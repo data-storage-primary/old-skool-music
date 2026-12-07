@@ -5,7 +5,7 @@
 // To change your PIN: open make-pin.html on your site, type a new PIN,
 // and paste the line it gives you over the PIN_HASH line below.
 
-const PIN_HASH = "df0172595006c85d8dc2219bbf26ac5b007db78dbd8d90f5d495f155bb982ba8";   // PIN: 20091961
+const PIN_HASH = "df0172595006c85d8dc2219bbf26ac5b007db78dbd8d90f5d495f155bb982ba8";
 
 // Turns a typed PIN into the scrambled version, to compare with PIN_HASH
 async function scramblePin(pin) {
